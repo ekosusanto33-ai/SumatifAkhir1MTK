@@ -619,11 +619,9 @@
             const currentUserId = window.auth.currentUser?.uid || 'Anonim';
             document.getElementById('result-user-id').textContent = currentUserId;
 
-            // BAGIAN INI MEMUNCULKAN NILAI
-            document.getElementById('final-score').textContent = finalScore;
-            
-            document.getElementById('submission-status').textContent = 'Mengirim hasil ujian ke database...';
-
+            // // BAGIAN INI MEMUNCULKAN NILAI (Dikerjakan SINKRON)
+document.getElementById('final-score').textContent = finalScore;
+//
             // Data untuk disimpan
             const submissionData = {
                 appId: typeof __app_id !== 'undefined' ? __app_id : 'default-app-id',
